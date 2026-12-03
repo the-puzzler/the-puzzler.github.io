@@ -1,6 +1,11 @@
 [
   {
     "title": "Beautiful on the Inside",
+    "x_post": {
+      "id": "2126692725361959321",
+      "likes": 1518,
+      "checked_at": "2026-12-03"
+    },
     "date": "2026-11-28",
     "path": "posts/beautiful-on-the-inside/beautiful-on-the-inside.html",
     "description": "How to create beautiful internal representations (and grok 6× faster) by pulling each activation towards its nearest neighbours.",
